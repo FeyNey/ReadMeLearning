@@ -42,6 +42,8 @@ To clean all and restart all your services
 make re
 ````
 
+---
+
 ### Ressources
 
 Dockerfiles doc :  https://docs.docker.com/reference/dockerfile/
@@ -59,7 +61,11 @@ AI use : Indentation level in docker-compose, verification of global variable wi
 
 #### Virtual Machines vs Docker
 
-here s text
+Containers are lightweight software packages that contain all the dependencies required to execute the contained software application.
+The principal differencies between containers and Virtual Machines (VM) is that VM have their own operating system kernel to execute the system procesess where has docker use the host machine as a kernel dependencies to executes commands.
+
+VM is great cause it assure full isolation from your system but take more space on disk storage, is more slow to launch and are more ressources requesting
+Whereas on the other part, docker is more quick to start, provide a very fast modifiable environnement and are lightweight but their are all on the same underlying hardware system witch can be dangerous throught nefarious actors and can implicated some bugs if kernels aren't both linux related operating system
 
 #### Secrets vs Environment Variables
 
@@ -75,5 +81,4 @@ and then
 
 the end
 
----
 ---
